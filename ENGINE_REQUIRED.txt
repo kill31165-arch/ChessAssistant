@@ -1,0 +1,5 @@
+Add the compatible ARM64 Android Stockfish UCI executable here and name it exactly:
+stockfish-arm64
+
+Do not put a desktop Linux, Windows, or macOS Stockfish binary here.
+The GitHub Actions workflow intentionally stops if the Android engine is missing.
